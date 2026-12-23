@@ -6,7 +6,7 @@ Public GitHub Pages site for **IPO GMP India** (`in.ipogmp.tracker`), hosted at 
 - `index.html` — App overview and disclaimer
 - `privacy.html` — Privacy Policy (covers InMobi ads and Android Advertising ID)
 - `app-ads.txt` — Placeholder for your InMobi authorized seller line
-- `downloads/IPO-GMP-India-v2.1.1.apk` — Compiled Android APK (v2.1.1, 2.4 MB; no source code is hosted here)
+- `downloads/IPO-GMP-India-v2.1.2.apk` — Compiled Android APK (v2.1.2, 2.8 MB; no source code is hosted here)
 - `.nojekyll` — Serves static files directly on GitHub Pages
 
 ## Next steps
