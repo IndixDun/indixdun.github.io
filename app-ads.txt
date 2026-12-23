@@ -1,0 +1,4 @@
+# Placeholder app-ads.txt for IPO GMP India (in.ipogmp.tracker)
+# Replace this comment with the exact line provided in your InMobi Publisher Dashboard
+# under Account / Inventory -> app-ads.txt (for example):
+# inmobi.com, <YOUR_PUBLISHER_ID>, DIRECT, 83e75a7ae333ca9d
